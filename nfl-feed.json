@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T13:27:36.601Z",
+  "updated_at": "2026-11-28T21:11:13.386Z",
   "teams": {
     "DEN": {
       "division": "AFC West",
@@ -10,17 +10,16 @@
       "conference_seed": null,
       "division_rank": 1,
       "division_record": "8-3",
-      "mode": "final",
-      "opponent": "PIT",
-      "opponent_name": "Pittsburgh Steelers",
-      "opponent_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/pit.png",
-      "home_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/pit.png",
-      "away_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/den.png",
-      "home_away": "away",
-      "team_score": 5,
-      "opp_score": 27,
-      "result": "L",
-      "display": "Final: 5-27 vs PIT"
+      "mode": "upcoming",
+      "opponent": "MIA",
+      "opponent_name": "Miami Dolphins",
+      "opponent_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/mia.png",
+      "home_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/den.png",
+      "away_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/mia.png",
+      "home_away": "home",
+      "kickoff": "2026-12-06T21:05Z",
+      "kickoff_display": "Sun, Dec 6, 4:05 PM EST",
+      "display": "vs MIA — Sun, Dec 6, 4:05 PM EST"
     },
     "KC": {
       "division": "AFC West",
@@ -175,17 +174,16 @@
         "conference_seed": null,
         "division_rank": 1,
         "division_record": "8-3",
-        "mode": "final",
-        "opponent": "PIT",
-        "opponent_name": "Pittsburgh Steelers",
-        "opponent_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/pit.png",
-        "home_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/pit.png",
-        "away_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/den.png",
-        "home_away": "away",
-        "team_score": 5,
-        "opp_score": 27,
-        "result": "L",
-        "display": "Final: 5-27 vs PIT"
+        "mode": "upcoming",
+        "opponent": "MIA",
+        "opponent_name": "Miami Dolphins",
+        "opponent_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/mia.png",
+        "home_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/den.png",
+        "away_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/mia.png",
+        "home_away": "home",
+        "kickoff": "2026-12-06T21:05Z",
+        "kickoff_display": "Sun, Dec 6, 4:05 PM EST",
+        "display": "vs MIA — Sun, Dec 6, 4:05 PM EST"
       },
       {
         "abbr": "KC",
