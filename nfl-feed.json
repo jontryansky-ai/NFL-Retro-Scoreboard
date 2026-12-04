@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T07:27:48.536Z",
+  "updated_at": "2026-12-04T16:16:20.818Z",
   "teams": {
     "DEN": {
       "division": "AFC West",
@@ -30,17 +30,16 @@
       "conference_seed": null,
       "division_rank": 1,
       "division_record": "9-3",
-      "mode": "final",
-      "opponent": "LAR",
-      "opponent_name": "Los Angeles Rams",
-      "opponent_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/lar.png",
-      "home_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/lar.png",
+      "mode": "upcoming",
+      "opponent": "CIN",
+      "opponent_name": "Cincinnati Bengals",
+      "opponent_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/cin.png",
+      "home_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/cin.png",
       "away_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/kc.png",
       "home_away": "away",
-      "team_score": 17,
-      "opp_score": 10,
-      "result": "W",
-      "display": "Final: 17-10 vs LAR"
+      "kickoff": "2026-12-13T18:00Z",
+      "kickoff_display": "Sun, Dec 13, 1:00 PM EST",
+      "display": "@ CIN — Sun, Dec 13, 1:00 PM EST"
     },
     "LAC": {
       "division": "AFC West",
@@ -175,17 +174,16 @@
         "conference_seed": null,
         "division_rank": 1,
         "division_record": "9-3",
-        "mode": "final",
-        "opponent": "LAR",
-        "opponent_name": "Los Angeles Rams",
-        "opponent_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/lar.png",
-        "home_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/lar.png",
+        "mode": "upcoming",
+        "opponent": "CIN",
+        "opponent_name": "Cincinnati Bengals",
+        "opponent_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/cin.png",
+        "home_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/cin.png",
         "away_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/kc.png",
         "home_away": "away",
-        "team_score": 17,
-        "opp_score": 10,
-        "result": "W",
-        "display": "Final: 17-10 vs LAR"
+        "kickoff": "2026-12-13T18:00Z",
+        "kickoff_display": "Sun, Dec 13, 1:00 PM EST",
+        "display": "@ CIN — Sun, Dec 13, 1:00 PM EST"
       },
       {
         "abbr": "DEN",
