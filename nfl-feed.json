@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T10:55:25.994Z",
+  "updated_at": "2026-12-06T18:59:35.469Z",
   "teams": {
     "DEN": {
       "division": "AFC West",
@@ -50,16 +50,20 @@
       "conference_seed": null,
       "division_rank": 4,
       "division_record": "1-10",
-      "mode": "upcoming",
+      "mode": "live",
       "opponent": "TB",
       "opponent_name": "Tampa Bay Buccaneers",
       "opponent_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/tb.png",
       "home_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/tb.png",
       "away_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/lac.png",
       "home_away": "away",
-      "kickoff": "2026-12-06T18:00Z",
-      "kickoff_display": "Sun, Dec 6, 1:00 PM EST",
-      "display": "@ TB — Sun, Dec 6, 1:00 PM EST"
+      "team_score": 0,
+      "opp_score": 0,
+      "status_detail": "5:05 - 2nd",
+      "down_distance": null,
+      "line_of_scrimmage": null,
+      "last_play": null,
+      "display": "vs TB: 0-0 · 5:05 - 2nd"
     },
     "LV": {
       "division": "AFC West",
@@ -237,16 +241,20 @@
         "conference_seed": null,
         "division_rank": 4,
         "division_record": "1-10",
-        "mode": "upcoming",
+        "mode": "live",
         "opponent": "TB",
         "opponent_name": "Tampa Bay Buccaneers",
         "opponent_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/tb.png",
         "home_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/tb.png",
         "away_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/lac.png",
         "home_away": "away",
-        "kickoff": "2026-12-06T18:00Z",
-        "kickoff_display": "Sun, Dec 6, 1:00 PM EST",
-        "display": "@ TB — Sun, Dec 6, 1:00 PM EST"
+        "team_score": 0,
+        "opp_score": 0,
+        "status_detail": "5:05 - 2nd",
+        "down_distance": null,
+        "line_of_scrimmage": null,
+        "last_play": null,
+        "display": "vs TB: 0-0 · 5:05 - 2nd"
       }
     ],
     "AFC East": [
