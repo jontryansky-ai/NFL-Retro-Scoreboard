@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T10:47:12.149Z",
+  "updated_at": "2026-12-22T17:48:20.370Z",
   "teams": {
     "DEN": {
       "division": "AFC West",
@@ -30,17 +30,16 @@
       "conference_seed": null,
       "division_rank": 4,
       "division_record": "9-5",
-      "mode": "final",
-      "opponent": "NE",
-      "opponent_name": "New England Patriots",
-      "opponent_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/ne.png",
+      "mode": "upcoming",
+      "opponent": "SF",
+      "opponent_name": "San Francisco 49ers",
+      "opponent_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/sf.png",
       "home_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/kc.png",
-      "away_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/ne.png",
+      "away_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/sf.png",
       "home_away": "home",
-      "team_score": 20,
-      "opp_score": 23,
-      "result": "L",
-      "display": "Final: 20-23 vs NE"
+      "kickoff": "2026-12-27T21:25Z",
+      "kickoff_display": "Sun, Dec 27, 4:25 PM EST",
+      "display": "vs SF — Sun, Dec 27, 4:25 PM EST"
     },
     "LAC": {
       "division": "AFC West",
@@ -131,17 +130,16 @@
       "conference_seed": null,
       "division_rank": 4,
       "division_record": "8-6",
-      "mode": "final",
-      "opponent": "KC",
-      "opponent_name": "Kansas City Chiefs",
-      "opponent_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/kc.png",
-      "home_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/kc.png",
+      "mode": "upcoming",
+      "opponent": "NYJ",
+      "opponent_name": "New York Jets",
+      "opponent_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/nyj.png",
+      "home_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/nyj.png",
       "away_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/ne.png",
       "home_away": "away",
-      "team_score": 23,
-      "opp_score": 20,
-      "result": "W",
-      "display": "Final: 23-20 vs KC"
+      "kickoff": "2026-12-27T18:00Z",
+      "kickoff_display": "Sun, Dec 27, 1:00 PM EST",
+      "display": "@ NYJ — Sun, Dec 27, 1:00 PM EST"
     },
     "NYJ": {
       "division": "AFC East",
@@ -239,17 +237,16 @@
         "conference_seed": null,
         "division_rank": 4,
         "division_record": "9-5",
-        "mode": "final",
-        "opponent": "NE",
-        "opponent_name": "New England Patriots",
-        "opponent_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/ne.png",
+        "mode": "upcoming",
+        "opponent": "SF",
+        "opponent_name": "San Francisco 49ers",
+        "opponent_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/sf.png",
         "home_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/kc.png",
-        "away_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/ne.png",
+        "away_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/sf.png",
         "home_away": "home",
-        "team_score": 20,
-        "opp_score": 23,
-        "result": "L",
-        "display": "Final: 20-23 vs NE"
+        "kickoff": "2026-12-27T21:25Z",
+        "kickoff_display": "Sun, Dec 27, 4:25 PM EST",
+        "display": "vs SF — Sun, Dec 27, 4:25 PM EST"
       }
     ],
     "AFC East": [
@@ -326,17 +323,16 @@
         "conference_seed": null,
         "division_rank": 4,
         "division_record": "8-6",
-        "mode": "final",
-        "opponent": "KC",
-        "opponent_name": "Kansas City Chiefs",
-        "opponent_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/kc.png",
-        "home_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/kc.png",
+        "mode": "upcoming",
+        "opponent": "NYJ",
+        "opponent_name": "New York Jets",
+        "opponent_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/nyj.png",
+        "home_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/nyj.png",
         "away_logo": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/logos/ne.png",
         "home_away": "away",
-        "team_score": 23,
-        "opp_score": 20,
-        "result": "W",
-        "display": "Final: 23-20 vs KC"
+        "kickoff": "2026-12-27T18:00Z",
+        "kickoff_display": "Sun, Dec 27, 1:00 PM EST",
+        "display": "@ NYJ — Sun, Dec 27, 1:00 PM EST"
       }
     ]
   }
